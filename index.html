@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>唐澤智哉 ｜ 経営コンサルタント・企業研修講師</title>
+<title>唐澤智哉 ｜ 経営コンサルタント</title>
 <meta name="description" content="唐澤智哉（からさわ ともや）。経営コンサルタント。中小企業診断士・ITストラテジスト。唐澤経営コンサルティング事務所 代表。中堅・中小企業の経営戦略・組織・人材・業務・会計・ITを一人で横断し、役員会や部門長会議に入って実行まで支援する。支援60社超、ご相談300社超。著書『プレイングマネジャーの「手放す」技術』（2026年12月）。">
 <link rel="canonical" href="https://tomoya.karasawaconsulting.jp/">
 <meta name="theme-color" content="#FBFCFD">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="唐澤智哉">
-<meta property="og:title" content="唐澤智哉 ｜ 経営コンサルタント・企業研修講師">
+<meta property="og:title" content="唐澤智哉 ｜ 経営コンサルタント">
 <meta property="og:description" content="唐澤智哉（からさわ ともや）。経営コンサルタント。中小企業診断士・ITストラテジスト。唐澤経営コンサルティング事務所 代表。中堅・中小企業の経営戦略・組織・人材・業務・会計・ITを一人で横断し、役員会や部門長会議に入って実行まで支援する。支援60社超、ご相談300社超。著書『プレイングマネジャーの「手放す」技術』（2026年12月）。">
 <meta property="og:url" content="https://tomoya.karasawaconsulting.jp/">
 <meta property="og:image" content="https://tomoya.karasawaconsulting.jp/images/og.jpg">
@@ -53,7 +53,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 
 <style>
 /* ═══════════════════════════════════════════════════════════
-   唐澤智哉 ── 個人ハブページ  第74稿
+   唐澤智哉 ── 個人ハブページ  第75稿
+   第75稿（2026-12-26）：本人「どっちもOK」。①導線の3枚を 研修→発信→経営顧問 の順にし、顧問の説明を短く
+     （朝6時・初回無料は事務所サイトの顧問のページに任せる。リンクは残す）。依頼の欄も顧問を最後へ。
+     ③肩書は「経営コンサルタント」だけに戻した（本人：研修講師と並べると、その辺の研修講師と一緒にされる。
+       「経営コンサルタントが研修に立つ」と読ませる）。研修は冒頭の1文と #training で伝える。
+     ②研修講師としての節 #training を新設（材料は事務所サイトに公開済みの文だけ。下書き_研修講師の区画_20261226.md）。
    第74稿（2026-12-26）：ChatGPT・Gemini の診断から9件（採否は 検討_ChatGPTとGeminiの改善案の採否_20261226.md）。
      肩書に企業研修講師／登壇・監修の実績を前半の #record へ移した／書籍の帯に研修の導線と刊行のお知らせ／
      信頼の帯に講師歴・登壇回数・支援社数／冒頭にページ内リンク／依頼の欄に研修・講演のページへのリンク／
@@ -277,6 +282,17 @@ a:focus-visible,summary:focus-visible{
 .jump{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.5rem;font-size:.88rem;font-weight:700;}
 .jump a{color:var(--blue);}
 .jump a::before{content:"↓";margin-right:.3em;}
+/* ═══ 研修の節 #training（第75稿） ═══ */
+.pairs{margin:0 0 1.4rem;padding:0;list-style:none;border-top:1px solid var(--line);}
+.pairs li{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;padding:1rem 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.8;}
+.pairs li.hd{font-size:.8rem;font-weight:700;color:var(--ink-3);letter-spacing:.06em;padding:.7rem 0;}
+.pairs li span:last-child{font-weight:700;}
+.pairs li.hd span:last-child{font-weight:700;}
+@media (max-width:640px){ .pairs li{grid-template-columns:1fr;gap:.3rem;} .pairs li.hd{display:none;}
+  .pairs li span:first-child{color:var(--ink-3);font-size:.88rem;} }
+.voices{margin:0 0 .8rem;padding:0;list-style:none;display:grid;gap:.9rem;}
+.voices li{padding:1.2rem 1.4rem;border-radius:10px;background:var(--tint);font-size:.95rem;line-height:1.9;}
+.copybox{padding:1.3rem 1.5rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;line-height:1.95;user-select:all;}
 .jump a:hover{text-decoration:underline;text-underline-offset:.22em;}
 
 .btn{display:inline-flex;align-items:center;gap:.7rem;padding:1.05rem 2rem;border-radius:7px;
@@ -606,7 +622,7 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
     <details class="mmenu">
       <summary>MENU</summary>
       <ul>
-        <li><a href="#services">研修・講演・顧問</a></li>
+        <li><a href="#training">研修の内容</a></li>
         <li><a href="#record">登壇・監修の実績</a></li>
         <li><a href="#books">著書</a></li>
         <li><a href="#who">何を見ているか</a></li>
@@ -628,13 +644,13 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="rise">
-        <p class="role label"><span class="nb">経営コンサルタント・</span><span class="nb">企業研修講師</span></p>
+        <p class="role label">経営コンサルタント</p>
         <h1 class="name">唐澤 智哉</h1>
         <p class="name-en mark">Tomoya&nbsp;Karasawa</p>
 
         <p class="tagline">会社の中に入らないと、<br>見えないことがある。</p>
         <p class="sub">数字だけ見ても分からない。<br>社長の話だけ聞いても分からない。<br><strong>役員会に出る。管理職と話す。現場まで行く。</strong></p>
-        <p class="hero-id">唐澤経営コンサルティング事務所 代表。経営顧問、企業研修・講演、記事の執筆・監修をお受けしています。</p>
+        <p class="hero-id">唐澤経営コンサルティング事務所 代表。経営の現場に入りながら、企業研修・講演にも登壇しています。</p>
 
         <div class="hero-acts">
           <a class="btn btn-solid" href="#contact">ご相談・ご依頼
@@ -643,7 +659,7 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
         </div>
         <nav class="jump" aria-label="このページの中で">
-          <a href="#services">研修・講演</a><a href="#record">登壇・監修の実績</a><a href="#books">著書</a><a href="#contact">ご依頼</a>
+          <a href="#training">研修の内容</a><a href="#record">登壇・監修の実績</a><a href="#books">著書</a><a href="#contact">ご依頼</a>
         </nav>
       </div>
 
@@ -710,23 +726,23 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
   <!-- ══════════ 導線 ══════════ -->
   <section class="routes" id="services">
     <div class="wrap">
-      <a class="route rise" href="https://karasawaconsulting.jp/services/remote-advisory/">
-        <span class="rn mark">Consulting</span>
-        <h3>経営に関するご相談</h3>
-        <p>経営戦略と経営計画の策定から、組織方針とKPI・目標への落とし込み、月次の経営会議・部門長会議まで。経営顧問として継続して入ります。<strong>社長おひとりと月に一度、数字を見て次の一手まで決める「社長向けリモート経営顧問」もあります（朝6時から対応）。初回60分は無料です。</strong>問題意識はあるものの、課題の優先順位が定まっていない段階でもご相談いただけます。</p>
-        <span class="go">リモート経営顧問を見る<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
-      </a>
-      <a class="route rise" href="#contact">
+      <a class="route rise" href="#training">
         <span class="rn mark">Speaking</span>
         <h3>講演・企業研修</h3>
         <p>新入社員から管理職・経営層までの階層別研修、会計基本理解・ロジカルシンキング・問題解決・生成AI活用などのテーマ別研修を行っています。経営やDX、組織づくりをテーマとした講演・セミナーにも登壇しています。</p>
-        <span class="go">研修・講演を相談する<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+        <span class="go">研修の内容を見る<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
       </a>
       <a class="route rise" href="#media">
         <span class="rn mark">Media</span>
         <h3>書いているもの、話しているもの</h3>
         <p>経営や組織について考えていること、現場で感じたことを、経営コラム、note、YouTube、音声で発信しています。記事の執筆・監修、取材もお受けしています。</p>
         <span class="go">読む・観る・聴く<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+      </a>
+      <a class="route rise" href="https://karasawaconsulting.jp/services/remote-advisory/">
+        <span class="rn mark">Consulting</span>
+        <h3>経営に関するご相談</h3>
+        <p>経営戦略と経営計画の策定から、組織方針とKPI・目標への落とし込み、月次の経営会議・部門長会議まで。経営顧問として継続して入ります。</p>
+        <span class="go">リモート経営顧問を見る<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
       </a>
     </div>
   </section>
@@ -769,6 +785,48 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
         </ul>
 
         <p style="margin-top:2rem;"><a class="tlink" href="https://karasawaconsulting.jp/speaking/">講演・執筆・監修のご依頼（事務所サイト）</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ 研修の場で、していること（2026-12-26 第75稿。材料は事務所サイトに公開済みの文だけ） ══════════ -->
+  <section class="sec" id="training">
+    <div class="wrap sec-grid">
+      <div class="aside">
+        <span class="n mark">Training</span>
+        <h2>研修の場で、<br>していること</h2>
+        <p class="hint">経営コンサルタントとして中堅・中小企業の現場に入りながら、管理職研修に登壇しています。研修の前に、経営者と、受講される方の上長に伺います。そのうえで、御社で実際に起きていることを演習に入れて設計します。唐澤本人が登壇し、教材も本人が作ります。</p>
+      </div>
+      <div class="col rise">
+        <h3>管理職研修で扱うこと</h3>
+        <ul class="pairs">
+          <li class="hd"><span>いま、現場で起きていること</span><span>研修で扱うこと</span></li>
+          <li><span>「自分でやった方が早い」で、引き取ってしまう</span><span>手放してはいけない4つを決め、それ以外を渡す</span></li>
+          <li><span>渡すと丸投げになりそうで、怖い</span><span>目的・成果・期限・判断してよい範囲・相談してほしい条件の五つを合意する</span></li>
+          <li><span>渡したあと、つい口を出してしまう</span><span>確認の頻度を、信頼ではなくリスクで決める</span></li>
+          <li><span>任せているつもりだが、部下が育たない</span><span>任せる範囲を4段階で広げ、人を能力・経験・意欲・自信の四つで見る</span></li>
+        </ul>
+        <p>本にまとめたのも、このテーマです。<a class="tlink" href="https://karasawaconsulting.jp/services/training-seminars/management/">管理職研修のカリキュラムを見る</a></p>
+        <h3>研修の場で起きたこと</h3>
+        <p>1on1の演習で、見学していた管理職から反発が出ました。「部下の話を聴くだけでは、上司らしくない」「ダメなものはダメだと言うべきだ」。</p>
+        <p>この問題意識は、実務としては正しいものでした。否定はしません。起きていたのは、<strong>業務判断の軸と、聴く技術の軸が、1つに混ざっていたこと</strong>です。両方に理があると認めたうえで軸を分け、同じ面談の中でモードを切り替える型に落としました。そして、研修の設計そのものを直しました。</p>
+        <h3>受講者アンケートから</h3>
+        <ul class="voices">
+          <li>面談の方法や、部下への仕事の振り方。一方的な指示にはならないよう意識していたつもりだが、振り返ってみると、結局アドバイスをした時点で思考停止していた事例に気付けた。</li>
+          <li>話の内容がわかり易く、実体験を交えての話で理想論だけでないことが、よくあるセミナーと違っていた。</li>
+          <li>講師のご経験から、質問に対してもとても明快な回答を頂けたことや、こちらのワークの回答も瞬時に噛み砕いて理解頂けるところが素晴らしいと思いました。</li>
+        </ul>
+        <p class="muted">※一部は原文から抜粋しています。</p>
+        <h3>どんな話し方をするか</h3>
+        <ul class="reads">
+          <li><a href="https://www.youtube.com/watch?v=LhPhFPD_azg">
+            <span class="rn mark">01</span><span class="rt">部下の成長を加速させる 効果的な業務委任とフィードバック術<small>仕事の任せ方（著書のテーマ）</small></span><span class="rm">YouTube</span></a></li>
+        </ul>
+        <h3>研修会社・制作会社のご担当の方へ</h3>
+        <p>講師紹介や企画書に、そのままお使いください。</p>
+        <div class="copybox">唐澤智哉（からさわ ともや）。経営コンサルタント。中小企業診断士・ITストラテジスト。唐澤経営コンサルティング事務所 代表。中堅・中小企業の経営戦略・組織・人材・業務・会計・ITを一人で横断し、役員会や部門長会議に入って実行まで支援する。支援60社超、ご相談300社超。著書『プレイングマネジャーの「手放す」技術』（2026年12月）。企業研修の講師歴は10年以上。新入社員から経営層までの階層別研修と、管理職の仕事の任せ方・部下育成・評価者研修などのテーマ別研修に、年間100日以上登壇している。</div>
+        <p style="margin-top:2rem;"><a class="btn btn-solid" href="https://karasawaconsulting.jp/services/training-seminars/">研修について問い合わせる
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></p>
       </div>
     </div>
   </section>
@@ -1201,8 +1259,6 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
       </div>
       <div class="col rise">
         <ul class="asks">
-          <li>経営のご相談（初回60分・無料）</li>
-          <li><a class="tlink" href="https://karasawaconsulting.jp/services/remote-advisory/">社長向けリモート経営顧問</a>（月に一度、社長おひとりとのWeb会議。朝6時から対応）</li>
           <li><a class="tlink" href="https://karasawaconsulting.jp/services/training-seminars/management/">管理職研修：プレイングマネジャーの仕事の任せ方</a>（著書のテーマ）</li>
           <li><a class="tlink" href="https://karasawaconsulting.jp/speaking/">講演・セミナー</a>（企業主催／自治体・支援機関主催）</li>
           <li><a class="tlink" href="https://karasawaconsulting.jp/services/training-seminars/">企業研修</a>：階層別（新入社員／中堅社員／管理職／経営層）</li>
@@ -1210,6 +1266,7 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
           <li>eラーニング・動画講座の収録</li>
           <li><a class="tlink" href="https://karasawaconsulting.jp/speaking/">記事の執筆・監修</a></li>
           <li>取材・コメント</li>
+          <li>経営のご相談・経営顧問（<a class="tlink" href="https://karasawaconsulting.jp/services/remote-advisory/">社長向けリモート経営顧問</a>）</li>
         </ul>
         <p class="muted">ご相談内容と、ご希望の時期・形式をお知らせください。ご予算が決まっている場合は、あわせてお知らせください。内容を確認したうえで、進め方をご相談させていただきます。</p>
         <p class="muted">研修・講演・執筆・監修のご依頼も、下のボタンの先にある同じフォームでお受けしています。</p>
@@ -1304,7 +1361,7 @@ footer .btm{margin-top:2.2rem;font-size:.7rem;letter-spacing:.08em;opacity:.42;}
     "alternateName": ["唐澤 智哉", "からさわ ともや", "Tomoya Karasawa"],
     "url": "https://tomoya.karasawaconsulting.jp/",
     "image": "https://tomoya.karasawaconsulting.jp/images/portrait.jpg",
-    "jobTitle": ["経営コンサルタント", "企業研修講師"],
+    "jobTitle": "経営コンサルタント",
     "birthPlace": {
       "@type": "Place",
       "name": "東京都"
